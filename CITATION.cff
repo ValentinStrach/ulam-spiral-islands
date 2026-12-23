@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Islands of non-primes in the Ulam spiral: at least 13 cells, and the first island from the centre"
+title: "Islands of non-primes in the Ulam spiral: at least 13 cells, and the first island of 2 to 24 cells from the centre"
 type: software
 authors:
   - family-names: Strach

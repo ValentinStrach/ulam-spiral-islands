@@ -16,7 +16,7 @@ classification:
   msc2020: ["11A41", "11Y11"]
 
 sources:
-  - title: "Islands of non-primes in the Ulam spiral: at least 13 cells, and the first island from the centre"
+  - title: "Islands of non-primes in the Ulam spiral: at least 13 cells, and the first island of 2 to 24 cells from the centre"
     type: original-proof
     relationship: other
     location: "README.md in this repository"
