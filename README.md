@@ -1,5 +1,9 @@
 # Islands of non-primes in the Ulam spiral
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25561037.svg)](https://doi.org/10.5281/zenodo.25561037)
+
+Archived on Zenodo: version 1.0.0 [10.5281/zenodo.25561038](https://doi.org/10.5281/zenodo.25561038), all versions [10.5281/zenodo.25561037](https://doi.org/10.5281/zenodo.25561037).
+
 Write the positive integers in a square spiral (1 at the centre, 2 to its right, then counterclockwise) and treat every prime as a wall. An **island** is a finite, connected group of non-prime cells (cells sharing a side) whose neighbours outside the group are all prime, and which does not contain 1.
 
 Ya-Ping Lu conjectured in OEIS [A341541](https://oeis.org/A341541) (2021) that there is no island of two or more cells. A 13-cell island centred at 1017680554182029066 was given on Left to Solve in November 2026 ([lefttosolve2/open-math-agents pull request 43329](https://github.com/lefttosolve2/open-math-agents/pull/43329), reviewed in issue 184694).

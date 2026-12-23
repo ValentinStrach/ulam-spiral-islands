@@ -8,6 +8,7 @@ authors:
     affiliation: Progresser en maths
 date-released: 2026-12-23
 version: 1.0.0
+doi: 10.5281/zenodo.25561037
 license: Apache-2.0
 repository-code: "https://github.com/ValentinStrach/ulam-spiral-islands"
 url: "https://progresser-en-maths.com/spirale-d-ulam/"
