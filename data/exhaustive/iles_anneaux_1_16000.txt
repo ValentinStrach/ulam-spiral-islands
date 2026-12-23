@@ -1,0 +1,12 @@
+ile taille=1 murs=4 min=10302 x=51 y=50
+ile taille=1 murs=4 min=10890 x=-52 y=-21
+ile taille=1 murs=4 min=1152 x=-12 y=17
+ile taille=1 murs=4 min=12 x=2 y=1
+ile taille=1 murs=4 min=13218 x=50 y=-57
+ile taille=1 murs=4 min=1452 x=-19 y=12
+ile taille=1 murs=4 min=1950 x=-22 y=9
+ile taille=1 murs=4 min=3672 x=-19 y=-30
+ile taille=1 murs=4 min=5520 x=-37 y=-6
+ile taille=1 murs=4 min=6660 x=24 y=41
+ile taille=1 murs=4 min=72 x=-4 y=-3
+ile taille=1 murs=4 min=8232 x=-4 y=-45

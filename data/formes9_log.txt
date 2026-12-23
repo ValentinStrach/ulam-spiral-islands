@@ -1,0 +1,1 @@
+formes=940982 generiques=0 diagonales=4

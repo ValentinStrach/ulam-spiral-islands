@@ -1,0 +1,18 @@
+taille 5 admissibles 0 bloquees 1 
+taille 8 admissibles 0 bloquees 2 
+taille 9 admissibles 0 bloquees 2 
+taille 11 admissibles 0 bloquees 6 
+taille 12 admissibles 0 bloquees 8 
+taille 13 admissibles 1 bloquees 6 (12, ((1, 1), (2, 0), (2, 2), (3, 1)))
+taille 14 admissibles 0 bloquees 18 
+taille 15 admissibles 0 bloquees 36 
+taille 16 admissibles 0 bloquees 45 
+taille 17 admissibles 0 bloquees 77 
+taille 18 admissibles 0 bloquees 158 
+taille 19 admissibles 0 bloquees 240 
+taille 20 admissibles 0 bloquees 388 
+taille 21 admissibles 0 bloquees 703 
+taille 22 admissibles 0 bloquees 1044 
+taille 23 admissibles 0 bloquees 1042 
+taille 24 admissibles 0 bloquees 654 
+taille 25 admissibles 0 bloquees 174 

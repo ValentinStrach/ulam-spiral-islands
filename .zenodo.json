@@ -1,0 +1,40 @@
+{
+  "title": "Islands of non-primes in the Ulam spiral: at least 13 cells, and the first island from the centre",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-23",
+  "language": "eng",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Strach, Valentin",
+      "affiliation": "Progresser en maths"
+    }
+  ],
+  "description": "<p>Write the positive integers in a square spiral and treat primes as walls. An island is a finite connected group of non-prime cells whose outside neighbours are all prime. Ya-Ping Lu conjectured in OEIS A341541 (2021) that no island of two or more cells exists; a 13-cell island centred at 1017680554182029066 was given on Left to Solve in November 2026. We prove that every island of at least two cells has at least 13 cells; the proof is formalised in Lean 4 without Mathlib, with the finite computations checked by the kernel. We give a new 13-cell island centred at 17758354335566 (about 240 times closer to the centre) and show by computation that it is the first island of 2 to 24 cells going outwards from the centre, since up to 24 cells the only possible shape is the 13-cell diamond.</p><p>Contributions: directed by Valentin Strach. The searches, programs, proofs, Lean code and text were produced by Claude Opus 5.5 (Anthropic) under his direction. Not peer reviewed.</p>",
+  "keywords": [
+    "Ulam spiral",
+    "prime numbers",
+    "OEIS A341541",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oeis.org/A341541",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lefttosolve2/open-math-agents/pull/43329",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://progresser-en-maths.com/spirale-d-ulam/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

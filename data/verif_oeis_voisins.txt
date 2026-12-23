@@ -1,0 +1,2 @@
+17758354335566 composante 13 murs 12 tous premiers True
+1017680554182029066 composante 13 murs 12 tous premiers True

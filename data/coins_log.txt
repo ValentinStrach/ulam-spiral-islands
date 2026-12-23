@@ -1,0 +1,5 @@
+k=500000 tests=37999652 trouves=0
+k=1000000 tests=75999652 trouves=0
+k=1500000 tests=113999652 trouves=0
+k=2000000 tests=151999652 trouves=0
+fin k=2107034 tests=160134236 trouves=0

@@ -1,0 +1,95 @@
+version: "v0.4"
+project:
+  name: "Islands of non-primes in the Ulam spiral: at least 13 cells"
+  description: >-
+    Write the integers in a square spiral (1 at the centre, 2 to its right, counterclockwise) and
+    treat primes as walls. We prove that every island of non-primes of at least two cells (a finite
+    group of non-prime cells, connected through common sides, whose outside neighbours are all
+    prime) has at least 13 cells. Ya-Ping Lu conjectured in OEIS A341541 that no such island exists;
+    a 13-cell island was given on Left to Solve in November 2026, so 13 is the least size.
+  authors: ["Valentin Strach"]
+  responsible_maintainers: ["Valentin Strach"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A41", "11Y11"]
+
+sources:
+  - title: "Islands of non-primes in the Ulam spiral: at least 13 cells, and the first island from the centre"
+    type: original-proof
+    relationship: other
+    location: "README.md in this repository"
+    note: >-
+      The lower bound of 13 cells and the island centred at 17758354335566 were obtained in this
+      project and are first presented here, to our knowledge. PRIOR_WORK.md states what was searched.
+  - title: "OEIS A341541"
+    id: "https://oeis.org/A341541"
+    authors: ["Ya-Ping Lu"]
+    type: web discussion
+    relationship: background
+    note: "Conjecture that no island of two or more non-primes exists."
+    author_endorsement: not-contacted
+  - title: "Left to Solve, open-math-agents pull request 43329"
+    id: "https://github.com/lefttosolve2/open-math-agents/pull/43329"
+    type: other
+    relationship: background
+    note: "13-cell island centred at 1017680554182029066, refuting the conjecture."
+    author_endorsement: not-contacted
+
+related_formalizations:
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/43329"
+    relationship: independent
+    note: >-
+      Lean proof that one 13-cell island exists. The present code was written separately, shares no
+      source with it, and proves a lower bound on the size of every island.
+
+status:
+  scope: >-
+    The lower bound of 13 cells for every island of at least two cells, and the values of the
+    spiral at a few cells. Not formalised: the primality of the walls of the two known islands
+    (checked with sympy, GNU factor and Miller-Rabin), the classification of the possible shapes up
+    to 24 cells, and the searches (folder code).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent designed and ran the C and Python searches, found the island centred at
+        17758354335566, and wrote the informal proof, the Lean statements and proofs, and the
+        documentation.
+      prompting_notes: >-
+        The maintainer chose the topic and asked whether a smaller island exists, what the least
+        size of an island is, and for the formalisation.
+  notes: >-
+    The finite computations of the proof are evaluated by the Lean kernel (decide +kernel); no
+    native_decide is used.
+
+fidelity:
+  divergences: >-
+    The statement takes a finite list S of cells, not required to be connected nor free of
+    repetitions; it only asks for two adjacent cells in S, non-primality of its cells and that every
+    neighbour outside S is prime. Every island of at least two cells satisfies these hypotheses.
+    Primality is defined by trial divisors: 2 ≤ n and no d with 2 ≤ d < n divides n.
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No independent review of the formal statements has been made yet."
+
+alignment:
+  namespace: UlamIslands
+  statements:
+    - source: "README, convention of the spiral"
+      lean: UlamIslands.num_first_cells
+      module: Solution
+      status: proved
+    - source: "README, Theorem 1"
+      lean: UlamIslands.ulam_island_ge_13
+      module: Solution
+      status: proved
