@@ -6,6 +6,8 @@ Archived on Zenodo: version 1.0.0 [10.5281/zenodo.25561038](https://doi.org/10.5
 
 Preprint (not peer reviewed): [alphaXiv 2612.ulam-spiral-nonprime-islands](https://www.alphaxiv.org/abs/2612.ulam-spiral-nonprime-islands), DOI [10.83249/79bv-vj51](https://doi.org/10.83249/79bv-vj51).
 
+Lean theorems registered with Palomar on 24 December 2026: [PALOMAR-2026-12-24-000133](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000133&version=1) (two theorems, commit `e70447e`). Registration is a mechanical check of the proofs; it is not a peer review.
+
 Write the positive integers in a square spiral (1 at the centre, 2 to its right, then counterclockwise) and treat every prime as a wall. An **island** is a finite, connected group of non-prime cells (cells sharing a side) whose neighbours outside the group are all prime, and which does not contain 1.
 
 Ya-Ping Lu conjectured in OEIS [A341541](https://oeis.org/A341541) (2021) that there is no island of two or more cells. A 13-cell island centred at 1017680554182029066 was given on Left to Solve in November 2026 ([lefttosolve2/open-math-agents pull request 43329](https://github.com/lefttosolve2/open-math-agents/pull/43329), reviewed in issue 184694).
